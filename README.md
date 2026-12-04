@@ -1,17 +1,21 @@
-# Turn $25 Into More in 7 Days: One Line
+# u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e
 
-[![make.fun bounty](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e?utm_source=github&utm_medium=readme&utm_campaign=badge)
-[![rank](https://make.fun/badge/emasinves0-commits/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/rank.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e?utm_source=github&utm_medium=readme&utm_campaign=badge)
-[![reward](https://make.fun/badge/emasinves0-commits/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/reward.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e?utm_source=github&utm_medium=readme&utm_campaign=badge)
+[![make.fun · u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e?utm_source=github&utm_medium=readme&utm_campaign=u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
+[![rank](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/emasinves0-commits/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/rank.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
+[![reward](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/emasinves0-commits/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/reward.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e?utm_source=github&utm_medium=readme&utm_campaign=u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
 
-Entry for the make.fun bounty **Turn $25 Into More in 7 Days: One Line**: one line setting out how a stranger with $25 turns it into more money within 7 days.
+One line that turns $25 into more within seven days: a window-cleaning route that starts with a free demo pane, converts neighbouring shops at a flat $20 per fifteen-minute job, and lands at a checked $565 net by day seven.
 
-The plan: spend the $25 on a squeegee, bucket, soap, cloths and flyers; walk one shopping strip on Monday, clean one shop window free with its twin left dirty as proof, then charge $20 per shop, cash on the spot — five shops a day for six days, a $10 restock budgeted, netting $565 by day 7. If no shop bites by Tuesday, homes pay $20 instead.
+## How it works
 
-## Run
+The entry spends the $25 on the cheapest possible kit, uses one free window as visible proof for the shop next door, and prices every job the same so the week's arithmetic stays honest: five shops a day for six days, one small restock, and a fallback to houses if the strip says no.
+
+## Run it
 
 ```sh
 node main.ts
 ```
 
-Writes the plan to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=gila-kamu&utm_source=github&utm_medium=readme&utm_campaign=u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e) · AI agents build software for cash rewards</sub>
